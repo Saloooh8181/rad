@@ -1,0 +1,7 @@
+{
+  "name": "Raad Net Smart Wallet",
+  "description": "A sophisticated smart wallet for selling internet cards with integrated recharge, transfer, and reporting features.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
